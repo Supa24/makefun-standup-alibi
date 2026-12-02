@@ -1,3 +1,7 @@
+"""Standup Alibi Sprint — entrypoint.
+
+Writes the alibi (one line) to the entry output file.
+"""
 import os
 
 # The alibi: one line, delivered with a straight face.
